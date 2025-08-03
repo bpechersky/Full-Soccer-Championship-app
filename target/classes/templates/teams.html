@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Teams</title>
+</head>
+<body>
+    <h1>Teams</h1>
+    <a href="/teams/add">➕ Add Team</a>
+    <ul>
+        <li th:each="team : ${teams}" th:text="${team.name}">Team Name</li>
+    </ul>
+    <p><a href="/">🏠 Home</a></p>
+</body>
+</html>
